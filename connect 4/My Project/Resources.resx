@@ -127,10 +127,13 @@
   <data name="yellow win end screen1" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\yellow win end screen1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="red win end screen" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\red win end screen.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="yellow counter" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\yellow counter.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="red win end screen" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\red win end screen.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="connect 4 title" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\connect 4 title.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>

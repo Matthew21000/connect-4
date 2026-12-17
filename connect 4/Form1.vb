@@ -49,8 +49,8 @@ Public Class Form1
             Picture1.BackColor = Color.Red
             PictureBox18.BackColor = Color.Red
         End If
-        endgame()
 
+        endgame()
 
     End Sub
     Sub EndGame()
@@ -143,8 +143,6 @@ Public Class Form1
     Sub column1()
         If y1 < 20 Then Exit Sub 'checks if column is full
 
-        Dim temp As Integer = (y1 - 20) / 120
-        temp = 5 - temp
         Dim counter As New PictureBox
         counter.Size = counter1y.Size
         counter.Location = New Point(220, y1)
@@ -152,11 +150,11 @@ Public Class Form1
 
         If go = "y" Then
             counter.BackgroundImage = counter1y.BackgroundImage 'sets immage to yellow counter
-            grid(temp, 0) = 1
+            grid(((y1 - 20) / 120), 0) = 1
             go = "r"
         Else
             counter.BackgroundImage = counter1r.BackgroundImage 'sets immage to red counter
-            grid(temp, 0) = 2
+            grid(((y2 - 20) / 120), 0) = 2
             go = "y"
         End If
 
@@ -168,8 +166,6 @@ Public Class Form1
     Sub column2()
         If y2 < 20 Then Exit Sub 'checks if column is full
 
-        Dim temp As Integer = (y2 - 20) / 120
-        temp = 5 - temp
         Dim counter As New PictureBox
         counter.Size = counter1y.Size
         counter.Location = New Point(340, y2)
@@ -177,11 +173,11 @@ Public Class Form1
 
         If go = "y" Then
             counter.BackgroundImage = counter1y.BackgroundImage 'sets immage to yellow counter
-            grid(temp, 1) = 1
+            grid(((y2 - 20) / 120), 1) = 1
             go = "r"
         Else
             counter.BackgroundImage = counter1r.BackgroundImage 'sets immage to red counter
-            grid(temp, 1) = 2
+            grid(((y2 - 20) / 120), 1) = 2
             go = "y"
         End If
 
@@ -193,8 +189,6 @@ Public Class Form1
     Sub column3()
         If y3 < 20 Then Exit Sub 'checks if column is full
 
-        Dim temp As Integer = (y3 - 20) / 120
-        temp = 5 - temp
         Dim counter As New PictureBox
         counter.Size = counter1y.Size
         counter.Location = New Point(460, y3)
@@ -202,11 +196,11 @@ Public Class Form1
 
         If go = "y" Then
             counter.BackgroundImage = counter1y.BackgroundImage 'sets immage to yellow counter
-            grid(temp, 2) = 1
+            grid(((y3 - 20) / 120), 2) = 1
             go = "r"
         Else
             counter.BackgroundImage = counter1r.BackgroundImage 'sets immage to red counter
-            grid(temp, 2) = 2
+            grid(((y3 - 20) / 120), 2) = 2
             go = "y"
         End If
 
@@ -218,8 +212,6 @@ Public Class Form1
     Sub column4()
         If y4 < 20 Then Exit Sub 'checks if column is full
 
-        Dim temp As Integer = (y4 - 20) / 120
-        temp = 5 - temp
         Dim counter As New PictureBox
         counter.Size = counter1y.Size
         counter.Location = New Point(580, y4)
@@ -227,11 +219,11 @@ Public Class Form1
 
         If go = "y" Then
             counter.BackgroundImage = counter1y.BackgroundImage 'sets immage to yellow counter
-            grid(temp, 3) = 1
+            grid(((y4 - 20) / 120), 3) = 1
             go = "r"
         Else
             counter.BackgroundImage = counter1r.BackgroundImage 'sets immage to red counter
-            grid(temp, 3) = 2
+            grid(((y4 - 20) / 120), 3) = 2
             go = "y"
         End If
 
@@ -243,8 +235,6 @@ Public Class Form1
     Sub column5()
         If y5 < 20 Then Exit Sub 'checks if column is full
 
-        Dim temp As Integer = (y5 - 20) / 120
-        temp = 5 - temp
         Dim counter As New PictureBox
         counter.Size = counter1y.Size
         counter.Location = New Point(700, y5)
@@ -252,11 +242,11 @@ Public Class Form1
 
         If go = "y" Then
             counter.BackgroundImage = counter1y.BackgroundImage 'sets immage to yellow counter
-            grid(temp, 4) = 1
+            grid(((y5 - 20) / 120), 4) = 1
             go = "r"
         Else
             counter.BackgroundImage = counter1r.BackgroundImage 'sets immage to red counter
-            grid(temp, 4) = 2
+            grid(((y5 - 20) / 120), 4) = 2
             go = "y"
         End If
 
@@ -267,8 +257,6 @@ Public Class Form1
     Sub column6()
         If y6 < 20 Then Exit Sub 'checks if column is full
 
-        Dim temp As Integer = (y6 - 20) / 120
-        temp = 5 - temp
         Dim counter As New PictureBox
         counter.Size = counter1y.Size
         counter.Location = New Point(820, y6)
@@ -276,11 +264,11 @@ Public Class Form1
 
         If go = "y" Then
             counter.BackgroundImage = counter1y.BackgroundImage 'sets immage to yellow counter
-            grid(temp, 5) = 1
+            grid(((y6 - 20) / 120), 5) = 1
             go = "r"
         Else
             counter.BackgroundImage = counter1r.BackgroundImage 'sets immage to red counter
-            grid(temp, 5) = 2
+            grid(((y6 - 20) / 120), 5) = 2
             go = "y"
         End If
 
@@ -291,8 +279,6 @@ Public Class Form1
     Sub column7()
         If y7 < 20 Then Exit Sub 'checks if column is full
 
-        Dim temp As Integer = (y7 - 20) / 120
-        temp = 5 - temp
         Dim counter As New PictureBox
         counter.Size = counter1y.Size
         counter.Location = New Point(940, y7)
@@ -300,11 +286,11 @@ Public Class Form1
 
         If go = "y" Then
             counter.BackgroundImage = counter1y.BackgroundImage 'sets immage to yellow counter
-            grid(temp, 6) = 1
+            grid(((y7 - 20) / 120), 6) = 1
             go = "r"
         Else
             counter.BackgroundImage = counter1r.BackgroundImage 'sets immage to red counter
-            grid(temp, 6) = 2
+            grid(((y7 - 20) / 120), 6) = 2
             go = "y"
         End If
 
