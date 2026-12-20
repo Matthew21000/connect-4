@@ -1,6 +1,7 @@
 ﻿Imports System.Configuration
 Imports System.IO
 Imports System.Reflection.Metadata.Ecma335
+Imports System.Threading
 
 Public Class Form1
     Dim grid(5, 6) As Integer
@@ -21,9 +22,9 @@ Public Class Form1
             Picture1.BackColor = Color.Red
             PictureBox18.BackColor = Color.Red
         End If
+
     End Sub
     Sub Form1_MouseClick(sender As Object, e As MouseEventArgs) Handles Me.MouseClick
-
 
         Dim x As Integer = e.X  'allows user to select a column to place in
         If x > 200 And x < 330 Then

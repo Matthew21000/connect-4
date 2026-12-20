@@ -1,6 +1,7 @@
 ﻿Imports System.Diagnostics.Metrics
 Imports System.Net.Security
 Imports System.Reflection.Metadata.Ecma335
+Imports System.Threading
 
 Public Class player_vs_ai
     Dim grid(13, 14) As Integer
@@ -21,9 +22,13 @@ Public Class player_vs_ai
         If go = "y" Then
             Picture1.BackColor = Color.Yellow
             PictureBox18.BackColor = Color.Yellow
+            TextBox1.BackColor = Color.Yellow
+            TextBox1.Text = "player's turn"
         Else
             Picture1.BackColor = Color.Red
             PictureBox18.BackColor = Color.Red
+            TextBox1.BackColor = Color.Red
+            TextBox1.Text = "ai's turn"
         End If
 
         For x = 0 To 14
@@ -76,13 +81,22 @@ Public Class player_vs_ai
 
         EndGame()
 
+
+
         If go = "y" Then
             Picture1.BackColor = Color.Yellow
             PictureBox18.BackColor = Color.Yellow
+            TextBox1.BackColor = Color.Yellow
+            TextBox1.Text = "player's turn"
         Else
             Picture1.BackColor = Color.Red
             PictureBox18.BackColor = Color.Red
+            TextBox1.BackColor = Color.Red
+            TextBox1.Text = "ai's turn"
         End If
+
+        wait(1000)
+
 
         aiturn()
 
@@ -108,9 +122,13 @@ Public Class player_vs_ai
         If go = "y" Then
             Picture1.BackColor = Color.Yellow
             PictureBox18.BackColor = Color.Yellow
+            TextBox1.BackColor = Color.Yellow
+            TextBox1.Text = "player's turn"
         Else
             Picture1.BackColor = Color.Red
             PictureBox18.BackColor = Color.Red
+            TextBox1.BackColor = Color.Red
+            TextBox1.Text = "ai's turn"
         End If
 
         EndGame()
@@ -392,13 +410,11 @@ Public Class player_vs_ai
                 End If
                 If ycount = 4 Then
                     ended = True
-                    Me.Refresh()
-                    Threading.Thread.Sleep(1000)
+                    wait(1000)
                     Form3.Show()
                 ElseIf rcount = 4 Then
                     ended = True
-                    Me.Refresh()
-                    Threading.Thread.Sleep(1000)
+                    wait(1000)
                     Form4.Show()
                 End If
             Next z
@@ -420,13 +436,11 @@ Public Class player_vs_ai
                 End If
                 If ycount = 4 Then
                     ended = True
-                    Me.Refresh()
-                    Threading.Thread.Sleep(1000)
+                    wait(1000)
                     Form3.Show()
                 ElseIf rcount = 4 Then
                     ended = True
-                    Me.Refresh()
-                    Threading.Thread.Sleep(1000)
+                    wait(1000)
                     Form4.Show()
                 End If
             Next z
@@ -436,13 +450,11 @@ Public Class player_vs_ai
             For y = 4 To 6
                 If grid(y, x) = 1 And grid(y + 1, x + 1) = 1 And grid(y + 2, x + 2) = 1 And grid(y + 3, x + 3) = 1 Then
                     ended = True
-                    Me.Refresh()
-                    Threading.Thread.Sleep(1000)
+                    wait(1000)
                     Form3.Show()
                 ElseIf grid(y, x) = 2 And grid(y + 1, x + 1) = 2 And grid(y + 2, x + 2) = 2 And grid(y + 3, x + 3) = 2 Then
                     ended = True
-                    Me.Refresh()
-                    Threading.Thread.Sleep(1000)
+                    wait(1000)
                     Form4.Show()
                 End If
             Next y
@@ -452,13 +464,11 @@ Public Class player_vs_ai
             For y = 7 To 9
                 If grid(y, x) = 1 And grid(y - 1, x + 1) = 1 And grid(y - 2, x + 2) = 1 And grid(y - 3, x + 3) = 1 Then
                     ended = True
-                    Me.Refresh()
-                    Threading.Thread.Sleep(1000)
+                    wait(1000)
                     Form3.Show()
                 ElseIf grid(y, x) = 2 And grid(y - 1, x + 1) = 2 And grid(y - 2, x + 2) = 2 And grid(y - 3, x + 3) = 2 Then
                     ended = True
-                    Me.Refresh()
-                    Threading.Thread.Sleep(1000)
+                    wait(1000)
                     Form4.Show()
                 End If
             Next y
@@ -624,5 +634,8 @@ Public Class player_vs_ai
         y7 -= 120
     End Sub
 
-
+    Sub wait(ByVal time As Integer)
+        Me.Refresh()
+        Thread.Sleep(time)
+    End Sub
 End Class

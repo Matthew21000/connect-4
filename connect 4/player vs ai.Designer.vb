@@ -42,6 +42,7 @@ Partial Class player_vs_ai
         PictureBox16 = New PictureBox()
         Picture1 = New PictureBox()
         PictureBox18 = New PictureBox()
+        TextBox1 = New TextBox()
         CType(PictureBox2, ComponentModel.ISupportInitialize).BeginInit()
         CType(PictureBox14, ComponentModel.ISupportInitialize).BeginInit()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
@@ -203,7 +204,7 @@ Partial Class player_vs_ai
         ' 
         counter1y.BackgroundImage = My.Resources.Resources.yellow_counter
         counter1y.BackgroundImageLayout = ImageLayout.Zoom
-        counter1y.Location = New Point(45, 97)
+        counter1y.Location = New Point(45, 71)
         counter1y.Name = "counter1y"
         counter1y.Size = New Size(100, 100)
         counter1y.TabIndex = 28
@@ -245,16 +246,27 @@ Partial Class player_vs_ai
         PictureBox18.TabIndex = 32
         PictureBox18.TabStop = False
         ' 
+        ' TextBox1
+        ' 
+        TextBox1.BackColor = Color.Red
+        TextBox1.BorderStyle = BorderStyle.None
+        TextBox1.Font = New Font("Comic Sans MS", 18F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        TextBox1.Location = New Point(1066, 120)
+        TextBox1.Name = "TextBox1"
+        TextBox1.Size = New Size(170, 51)
+        TextBox1.TabIndex = 33
+        TextBox1.Text = "ai's turn"
+        ' 
         ' player_vs_ai
         ' 
         AutoScaleMode = AutoScaleMode.None
         AutoSizeMode = AutoSizeMode.GrowAndShrink
         ClientSize = New Size(1318, 740)
-        Controls.Add(PictureBox18)
         Controls.Add(Picture1)
+        Controls.Add(TextBox1)
+        Controls.Add(PictureBox18)
         Controls.Add(PictureBox16)
         Controls.Add(counter1r)
-        Controls.Add(counter1y)
         Controls.Add(PictureBox15)
         Controls.Add(PictureBox13)
         Controls.Add(PictureBox12)
@@ -270,6 +282,7 @@ Partial Class player_vs_ai
         Controls.Add(PictureBox1)
         Controls.Add(PictureBox14)
         Controls.Add(PictureBox2)
+        Controls.Add(counter1y)
         Name = "player_vs_ai"
         Text = "player_vs_ai"
         CType(PictureBox2, ComponentModel.ISupportInitialize).EndInit()
@@ -293,6 +306,7 @@ Partial Class player_vs_ai
         CType(Picture1, ComponentModel.ISupportInitialize).EndInit()
         CType(PictureBox18, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
+        PerformLayout()
     End Sub
 
     Friend WithEvents PictureBox2 As PictureBox
@@ -315,4 +329,5 @@ Partial Class player_vs_ai
     Friend WithEvents PictureBox16 As PictureBox
     Friend WithEvents Picture1 As PictureBox
     Friend WithEvents PictureBox18 As PictureBox
+    Friend WithEvents TextBox1 As TextBox
 End Class
